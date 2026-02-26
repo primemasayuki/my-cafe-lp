@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git:*)",
+      "Bash(powershell:*)",
+      "Bash(cmd:*)",
+      "Bash(where git:*)",
+      "Bash(/usr/bin/git:*)"
+    ]
+  }
+}
